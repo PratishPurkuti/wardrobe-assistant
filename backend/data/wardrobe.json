@@ -1,0 +1,107 @@
+{
+    "items": [
+        {
+            "id": "1",
+            "type": "shirt",
+            "color": "white",
+            "weather_suitability": [
+                "hot",
+                "warm"
+            ],
+            "brand": "Generic",
+            "category": "tops"
+        },
+        {
+            "id": "2",
+            "type": "pants",
+            "color": "blue",
+            "weather_suitability": [
+                "warm",
+                "cool"
+            ],
+            "brand": "Generic",
+            "category": "bottoms"
+        },
+        {
+            "id": "3",
+            "type": "jacket",
+            "color": "black",
+            "weather_suitability": [
+                "cool",
+                "cold"
+            ],
+            "brand": "Generic",
+            "category": "outerwear"
+        },
+        {
+            "id": "4",
+            "type": "Tshirt",
+            "color": "black",
+            "weather_suitability": [
+                "hot"
+            ],
+            "brand": "nike",
+            "category": "tops"
+        },
+        {
+            "id": "5",
+            "type": "Baggy pants",
+            "color": "dark blue",
+            "weather_suitability": [
+                "cool"
+            ],
+            "brand": "",
+            "category": "bottoms"
+        },
+        {
+            "id": "6",
+            "type": "red jacket",
+            "color": "red",
+            "weather_suitability": [
+                "cool"
+            ],
+            "brand": "",
+            "category": "outerwear"
+        },
+        {
+            "id": "7",
+            "type": "puffer jacket",
+            "color": "green",
+            "weather_suitability": [
+                "cold"
+            ],
+            "brand": "North Face",
+            "category": "tops"
+        },
+        {
+            "id": "8",
+            "type": "dress shoes",
+            "color": "Black",
+            "weather_suitability": [
+                "warm"
+            ],
+            "brand": "Playboy",
+            "category": "shoes"
+        },
+        {
+            "id": "9",
+            "type": "Buttoned T-shirt",
+            "color": "Brown",
+            "weather_suitability": [
+                "warm"
+            ],
+            "brand": "",
+            "category": "outerwear"
+        },
+        {
+            "id": "10",
+            "type": "Pants",
+            "color": "Brown",
+            "weather_suitability": [
+                "cool"
+            ],
+            "brand": "",
+            "category": "bottoms"
+        }
+    ]
+}
